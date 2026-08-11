@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="form.js"></script>
+  <link rel="icon" href="Hibiv logo.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="styles_newevent.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lumanosimo&display=swap" rel="stylesheet">
+  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <title>Event Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body class="bg">
+  <section id="title">
+    <div class="logo">
+      <img src="Hibiv logo.png" alt="logo"> HiViBh
+  </div>
+    <div class="menu">
+      <a href="index.html" >Home</a>
+      <a href="about.html">About Us</a>
+      <a href="new_event1.html" class="activee">Register Event</a>
+      <a href="doc.html">Our Events</a>
+      <a href="index.html#contact">Contact Us</a>
+    </div>
+    <div class="register">
+        <a href="loginpg.html">Login</a>
+</section>
+    <form id="eventForm" onsubmit="return validateForm()">
+        <div class="dabba">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" class="form-control">
+          <div class="errorMessage" id="nameError"></div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" class="form-control">
+          <div class="errorMessage" id="emailError"></div>
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" class="form-control">
+          <div class="errorMessage" id="passwordError"></div>
+          <label for="weddingType">Type of Wedding:</label>
+          <select id="weddingType" name="weddingType" class="form-control">
+            <option value="">Select an option</option>
+            <option value="Traditional">Traditional</option>
+            <option value="Destination">Destination</option>
+            <option value="Intimate">Intimate</option>
+            <option value="Other">Other</option>
+          </select>
+          <div class="errorMessage" id="weddingTypeError"></div>
+          <label for="costPerEvent">Cost for Individual Event:</label>
+          <input type="number" id="costPerEvent" name="costPerEvent" class="form-control">
+          <div class="errorMessage" id="costPerEventError"></div>
+          <label for="numGuests">Number of Guests:</label>
+          <input type="number" id="numGuests" name="numGuests" class="form-control">
+          <div class="errorMessage" id="numGuestsError"></div>
+          <label for="foodServed">Food Served:</label>
+          <input type="text" id="foodServed" name="foodServed" class="form-control">
+          <div class="errorMessage" id="foodServedError"></div>
+          <label for="accommodation">Accommodation:</label>
+          <input type="text" id="accommodation" name="accommodation" class="form-control">
+          <div class="errorMessage" id="accommodationError"></div>
+          <label for="howDidYouKnow">How did you get to know about us?</label>
+          <input type="text" id="howDidYouKnow" name="howDidYouKnow" class="form-control">
+          <div class="errorMessage" id="howDidYouKnowError"></div>
+        </div>
+        <button id="submitButton" type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <script>
+        function validateForm() {
+          alert("Enter all Details in the Form")
+          return false;
+        }
+      </script>
+</body>
+</html>

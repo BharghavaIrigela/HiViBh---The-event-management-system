@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="Hibiv logo.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="styles_newevent.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lumanosimo&display=swap" rel="stylesheet">
+  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <title>New Event</title>
+</head>
+<body class="bg">
+
+  <section id="title">
+    <div class="logo">
+      <img src="Hibiv logo.png" alt="logo"> HiViBh
+  </div>
+    <div class="menu">
+      <a href="index.html" >Home</a>
+      <a href="about.html">About Us</a>
+      <a href="new_event1.html" class="activee">Register Event</a>
+      <a href="doc.html">Our Events</a>
+      <a href="index.html#contact">Contact Us</a>
+    </div>
+    <div class="register">
+        <a href="loginpg.html">Login</a>
+</section>
+
+<section id="hero">
+  <div class="dabba">
+    <h2><center>Register your Event</center></h2>
+    <form id="eventForm" action="form.html" onsubmit="return validateForm('asdf')">
+      <label for="eventName">Event Name:</label>
+      <input type="text" id="eventName" name="eventName">
+
+      <label for="eventStartDate">Event Start Date:</label>
+      <input type="date" id="eventStartDate" name="eventStartDate" >
+
+      <label for="eventEndDate">Event End Date:</label>
+      <input type="date" id="eventEndDate" name="eventEndDate" >
+
+      <label for="eventTime">Event Time:</label>
+      <input type="time" id="eventTime" name="eventTime" >
+
+      <label for="eventVenue">Event Venue:</label>
+      <input type="text" id="eventVenue" name="eventVenue" >
+
+      <label for="eventDetails">Event Details:</label>
+      <textarea id="eventDetails" name="eventDetails" ></textarea>
+
+      <div class="containerbutton">
+        <button id="btn">
+          Further details
+            <div class="check-box">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+                    <path fill="transparent" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+                </svg>
+            </div>
+        </button>
+    </div>
+    <script type="text/javascript">
+        const btn = document.querySelector("#btn");
+        const btnText = document.querySelector("#btnText");
+
+        btn.onclick = () => {
+            btnText.innerHTML = "Thanks";
+            btn.classList.add("active");
+        };
+
+        function validateForm() {
+          const value = document.forms['eventForm'].eventName.value;
+          if (!value) {
+            alert("event name is required")
+            return false;
+          }
+        }
+    </script>
+    </form>
+  </div>
+</section>
+
+<div class="recent">
+  <p>Recent Events</p>
+</div>
+
+<div class="allcards">
+
+  <div class="container">
+    <div class="card">
+      <div class="front">
+        <img src="Virat's Marriage.jpg" alt="Virat's-Marriage">
+        <h2>Virat Kholi's Marriage</h2><br>
+      </div>
+      <div class="back">
+        <div class="sab">
+          <img src="blank-card-with-ribbon.jpg" alt="image">
+          <div class="sabtext">
+            <h3>Virat Kholi's Marriage</h3>
+            <p class="abt" >Virat Kholi's Marriage was a Major Event we have hosted which was a grand Success! A day of to be remembered that created moments and memories to be cherished for life</p>
+            <p class="duration">11.12.2017</p>
+            <p class="place">Green Garden Party Lawn</p>
+          </div>
+        </div>
+      </div>
+   </div>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <div class="front">
+        <img src="birthdayparty.jpg" alt="birthday">
+        <h2>Mr.Shane's Birthday Party</h2><br>
+      </div>
+      <div class="back">
+        <div class="sab">
+          <img src="blank-card-with-ribbon.jpg" alt="image">
+          <div class="sabtext">
+            <h3>Mr.Shane's Birthday Party</h3>
+            <p class="abt" align="center">Mr. Shane's birthday party was an absolute triumph! With its lively atmosphere, delicious food, and vibrant decorations, it was a celebration to remember.</p>
+            <p class="duration">11.05.2024</p>
+            <p class="place">Elite Party</p>
+            <p class="address">Church Road, Pragati Vihar,Bangalore</p>
+            
+          </div>
+        </div>
+      </div>
+   </div>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <div class="front">
+        <img src="Corporate.jpeg" alt="music_fest">
+        <h2>Team Lunch at IBM</h2><br>
+      </div>
+      <div class="back">
+        <div class="sab">
+          <img src="blank-card-with-ribbon.jpg" alt="image">
+          <div class="sabtext">
+            <h3>  Team Lunch</h3>
+            <p class="abt">The IBM team lunch was a resounding success, bringing together colleagues for a delicious meal and valuable camaraderie.It was a perfect blend of relaxation and networking.</p>
+            <p class="duration">25.03.2024</p>
+            <p class="place">Bagani Multicusine Restaurent</p>
+            <p class="address">Rabindra Bhawan, 35, Firozeshah Rd, Connaught Place,Bangalore</p>
+            
+          </div>
+        </div>
+      </div>
+   </div>
+  </div>
+
+
+</div>
+
+
+
+  <section class="footer">
+    <p>&copy; 2024 Eventify. All rights reserved.</p>
+</section>
+
+</body>
+</html>

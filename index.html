@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HiViBh</title>
+    <script>
+        function setCookie(cname, cvalue, exdays) {
+            var d = new Date();
+            d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+            var expires = "expires=" + d.toUTCString();
+            document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+        }
+
+        function getCookie(cname) {
+            var name = cname + "=";
+            var decodedCookie = decodeURIComponent(document.cookie);
+            var ca = decodedCookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') {
+                    c = c.substring(1);
+                }
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+
+        function checkCookie() {
+            var user = getCookie("username");
+            if (user != "") {
+                alert("Welcome again " + user);
+            } else {
+                user = prompt("Please enter your name:", "");
+                if (user != "" && user != null) {
+                    setCookie("username", user, 30);
+                }
+            }
+        }
+
+        function setOtherCookie() {
+            setCookie("exampleCookie", "exampleValue", 30);
+        }
+
+        function getOtherCookie() {
+            var exampleValue = getCookie("exampleCookie");
+            if (exampleValue != "") {
+                console.log("Example Cookie Value: " + exampleValue);
+            } else {
+                console.log("Example Cookie not found");
+            }
+        }
+    </script>
+    <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100&family=Raleway:wght@500&display=swap" rel="stylesheet">
+    <link rel="icon" href="Hibiv logo.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/e9e8b6d42b.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/7980eccd09.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg" onload="checkCookie()">
+    <section id="title">
+        <div class="logo">
+            <img src="Hibiv logo.png" alt="logo">HiViBh
+        </div>
+        <div class="menu">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="new_event1.html">Register Event</a>
+            <a href="doc.html">Our Events</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+        <div class="register">
+            <a href="login.html">Login</a>
+        </div>
+    </section>
+    <section class="hero">
+        <h1>Creating Memorable Events</h1>
+        <h2>Discover a seamless event experience</h2>
+        <a href="loginpg.html">Get Started</a>
+        <video class="elementor-video" src="Homepage_video.mp4" autoplay="" loop="" muted="muted" playsinline="" controlslist="nodownload"></video>
+    </section>
+    <br><br><br><br><br><br>
+    <section class="define">
+        <div class="row">
+            <div class="col">
+                <img src="loupe.png" style="height:200px;" alt="image">
+                <h1 class="hi">Discover</h1>
+                <p class="para1"><bold>"Create, join, and register your events with us effortlessly. Join now"</bold></p>
+            </div>
+            <div class="col">
+                <img src="pen.png" style="height:200px;" alt="image">
+                <h1 class="hi">Create</h1>
+                <p class="para1"><bold>"With HiVibh, you can easily register for events without any hassle. Save time and energy by using our intuitive event creation tools."</bold></p>
+            </div>
+            <div class="col">
+                <img src="add.png" style="height:200px;" alt="image">
+                <h1 class="hi">Join</h1>
+                <p class="para1"><bold>"Seamlessly join events, with HiVib you can quickly register your event with us.Register your event and rest is on us."</bold></p>
+            </div>
+            <div class="col">
+                <img src="removed.png" style="height:200px;" alt="image">
+                <h1 class="hi">Delete</h1>
+                <p class="para1"><bold>Need to cancel an event registered with us? No worries you can cancel the event in a few clicks. No questions asked."</bold></p>
+            </div>
+            <div class="col">
+            <img src="clipboard_5231879.png" style="height:200px;" alt="image">
+            <h1 class="hi">Track</h1>
+            <p class="para1"><bold>"Keep track at Ongoing and Completed Events. Our platforms saves all your events, so you can revisit previous favourites or delete completed ones."</bold></p>
+            </div>
+    
+        </div>
+    </section>
+    <section class="second">
+        <div class>
+            <h1 class="hi" style="font-style: oblique;" >Our Events</h1>
+        </div>
+        <div class="row-cards">
+            <div class="col">
+                <img src="Wedding.jpg" styles="width:50%" alt="image">
+                <h4 style="font-style: oblique;">Wedding</h4>
+                <p class="para" style="font-style: italic;"><bold>"Unforgettable, seamless, joyous"</bold></p>
+                <br>
+                <a href="form.html">Book</a>
+            </div>
+            <div class="col">
+                <img src="Ring Cermony.jpg" stlyes="width:50%" alt="image">
+                <h4 style="font-style: oblique;">Ring Cermony</h4>
+                <p class="para" style="font-style: italic;"><bold>"Elegant, romantic, memorable"</bold></p>
+                <br>
+                <a href="form.html">Book</a>
+            </div>
+            <br>
+            <br>
+            <div class="col">
+                <img src="Birthday.jpg" stlyes="width:50%" alt="image">
+                <h4 style="font-style: oblique;">Birthday Parties</h4>
+                <p class="para" style="font-style: italic;"><bold>"Fun-filled, heartwarming, unforgettable"</bold></p>
+                <br>
+                <a href="form.html">Book</a>
+            </div>
+            <div class="col">
+                <img src="Corporate Events.jpeg" stlyes="width:50%" alt="image">
+                <h4 style="font-style: oblique;">Corporate Events</h4>
+                <p class="para" style="font-style: italic;"><bold>"Fun-filled, heartwarming, unforgettable"</bold></p>
+                <br>
+                <a href="form.html">Book</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="dabba" id="contact">
+        <div class="andarwaladabba">
+        <div class="hi">
+            <h1 class="hi">Connect With Us</h1>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="icon"><i class="fa-sharp fa-solid fa-location-dot"></i></div>
+                <h3>Address</h3>
+                <p>Golden Farms,HSR Layout,Indra Nagar,<br>Distt.Bangalore PIN-5600 36 (K.A.), India</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62207.70962117769!2d77.56449689302181!3d12.973012519932015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16a418770391%3A0xb50f46b826501036!2sIndiranagar%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1713596994439!5m2!1sen!2sin" width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+        <div class="col">
+    <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                <h3>Phone</h3>
+                <p>+91 789942356</p>
+    <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                <h3>Email</h3>
+                <p>HiViB_contact_us@gmail.com</p>
+            
+        
+        <div>
+            <h3>Send Message</h3>
+            <form action="HiViB_contact_us@gmail.com" method="post" enctype="text/plain">
+            <div class="inputbox">
+                <input type="text" name="" required="required">
+                <span>Your Name</span>
+                </div>
+
+            <div class="inputbox">
+                <input type="text" name="" required="required">
+                <span>Email Id</span>
+                </div>
+            <div class="inputbox">
+                <textarea required="required"></textarea>
+                <span>Message....</span>
+                </div>
+    
+                <div class="Send">
+                <button type="submit">Submit</button>
+            </div>
+            </form>
+        </div>
+        </div>
+        
+    </section>
+    
+    
+
+    <section class="footer">
+        <p>&copy; 2024 HiViBh. All rights reserved.</p>
+    </section>
+</body>
