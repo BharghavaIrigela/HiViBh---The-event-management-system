@@ -97,7 +97,7 @@ You only need:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/HiViBh.git
+git clone https://github.com/BharghavaIrigela/HiViBh---The-event-management-system
 ```
 
 Navigate into the project:
@@ -283,17 +283,9 @@ Future versions may introduce contribution guidelines as the project expands.
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License unless otherwise specified.
-
-See the `LICENSE` file for details.
-
----
-
 ## 👨‍💻 Author
 
-**Bharghava Irigela**
+**Irigela Bharghava Vardhan Reddy**
 
 Computer Science Engineering
 Amrita Vishwa Vidyapeetham, Bengaluru
