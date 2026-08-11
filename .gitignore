@@ -1,0 +1,96 @@
+# ==============================
+
+# Operating System Files
+
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+
+# IDE / Editor Files
+
+# ==============================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.swp
+*.swo
+
+# ==============================
+
+# Logs
+
+# ==============================
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==============================
+
+# Environment / Secrets
+
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+
+# Temporary Files
+
+# ==============================
+
+*.tmp
+*.temp
+*.bak
+*.old
+
+# ==============================
+
+# Build / Generated Files
+
+# ==============================
+
+dist/
+build/
+out/
+coverage/
+
+# ==============================
+
+# Node.js (for future versions)
+
+# ==============================
+
+node_modules/
+
+# ==============================
+
+# Python (for future backend)
+
+# ==============================
+
+**pycache**/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# ==============================
+
+# Miscellaneous
+
+# ==============================
+
+.DS_Store
+Thumbs.db
